@@ -1,0 +1,281 @@
+{
+  "name": "stoating",
+  "interface": {
+    "displayName": "stoating"
+  },
+  "plugins": [
+    {
+      "name": "polylith",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/stoating/clojure-polylith-skill.git",
+        "ref": "main"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Coding"
+    },
+    {
+      "name": "aero",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/stoating/clojure-aero-skill.git",
+        "ref": "main"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Coding"
+    },
+    {
+      "name": "babashka",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/stoating/clojure-babashka-skill.git",
+        "ref": "main"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Coding"
+    },
+    {
+      "name": "clojure-mcp",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/stoating/clojure-clojure-mcp-skill.git",
+        "ref": "main"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Coding"
+    },
+    {
+      "name": "integrant",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/stoating/clojure-integrant-skill.git",
+        "ref": "main"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Coding"
+    },
+    {
+      "name": "flow-storm",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/stoating/clojure-flow-storm-skill.git",
+        "ref": "main"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Coding"
+    },
+    {
+      "name": "hiccup",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/stoating/clojure-hiccup-skill.git",
+        "ref": "main"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Coding"
+    },
+    {
+      "name": "malli",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/stoating/clojure-malli-skill.git",
+        "ref": "main"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Coding"
+    },
+    {
+      "name": "portal",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/stoating/clojure-portal-skill.git",
+        "ref": "main"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Coding"
+    },
+    {
+      "name": "reagent",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/stoating/clojure-reagent-skill.git",
+        "ref": "main"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Coding"
+    },
+    {
+      "name": "replicant",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/stoating/clojure-replicant-skill.git",
+        "ref": "main"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Coding"
+    },
+    {
+      "name": "reitit",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/stoating/clojure-reitit-skill.git",
+        "ref": "main"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Coding"
+    },
+    {
+      "name": "shadow-cljs",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/stoating/clojure-shadow-cljs-skill.git",
+        "ref": "main"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Coding"
+    },
+    {
+      "name": "clojure",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/stoating/clojure-clojure-skill.git",
+        "ref": "main"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Coding"
+    },
+    {
+      "name": "datomic",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/stoating/clojure-datomic-skill.git",
+        "ref": "main"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Coding"
+    },
+    {
+      "name": "dataspex",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/stoating/clojure-dataspex-skill.git",
+        "ref": "main"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Coding"
+    },
+    {
+      "name": "nexus",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/stoating/clojure-nexus-skill.git",
+        "ref": "main"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Coding"
+    },
+    {
+      "name": "portfolio",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/stoating/clojure-portfolio-skill.git",
+        "ref": "main"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Coding"
+    },
+    {
+      "name": "cheshire",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/stoating/clojure-cheshire-skill.git",
+        "ref": "main"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Coding"
+    },
+    {
+      "name": "ring",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/stoating/clojure-ring-skill.git",
+        "ref": "main"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Coding"
+    },
+    {
+      "name": "bucket",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/stoating/clojure-bucket-skill.git",
+        "ref": "main"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Coding"
+    }
+  ]
+}

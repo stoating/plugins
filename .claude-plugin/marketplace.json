@@ -166,6 +166,14 @@
         "repo": "stoating/clojure-ring-skill"
       },
       "description": "Clojure Ring skill — Ring spec, handlers, middleware, request/response maps, Jetty adapter, WebSockets, sessions, cookies, params, async handlers, and anti-patterns."
+    },
+    {
+      "name": "bucket",
+      "source": {
+        "source": "github",
+        "repo": "stoating/clojure-bucket-skill"
+      },
+      "description": "Clojure Bucket skill — find where buckets help in a codebase, plan the adoption, add them, then test and monitor the result: grab, pass, gather, recover, check, spill, wrap, funnel!/fill, and exporting logs, errors and traces (JSON lines, ECS, OpenTelemetry)."
     }
   ]
 }
