@@ -104,6 +104,45 @@ Most plugins are also available as a standalone single-plugin marketplace for Cl
 
 ---
 
-## Adding a plugin
+## Maintaining the marketplace
 
-Add an entry to both catalogs: a `github` source in `.claude-plugin/marketplace.json`, and a `url` source (`https://github.com/<owner>/<repo>.git`, `"ref": "main"`) with `policy` and `category` in `.agents/plugins/marketplace.json`. Then add its rows to the tables above.
+The marketplace has two catalogs that must list the same plugins:
+
+| File | Read by | How it changes |
+|------|---------|----------------|
+| `.claude-plugin/marketplace.json` | Claude Code, GitHub Copilot CLI | edited by hand: **the only catalog to edit** |
+| `.agents/plugins/marketplace.json` | Codex CLI | generated from the one above by `scripts/sync_marketplaces.py`: never edit it by hand |
+
+### Adding, changing or removing a plugin
+
+1. Edit `.claude-plugin/marketplace.json`: add, change or remove the plugin's entry. Every entry needs a `github` source (`{"source": "github", "repo": "<owner>/<repo>"}`). The script stops with an error on any other kind of source, because it can't turn it into a Codex entry.
+2. Regenerate the Codex catalog:
+   ```
+   python3 scripts/sync_marketplaces.py
+   ```
+3. Update the tables in this README: "Available plugins", and "Individual plugin repositories" when the plugin's repository is a marketplace of its own.
+4. Commit both catalogs and the README together.
+
+Before pushing, you can run the same check as CI:
+
+```
+python3 scripts/sync_marketplaces.py --check
+```
+
+The script needs only Python 3, with no packages to install.
+
+### The check in CI
+
+The `Check marketplaces` workflow (`.github/workflows/check-marketplaces.yml`) runs `python3 scripts/sync_marketplaces.py --check` on `ubuntu-latest` for every push to `main` and every pull request. It fails when the committed Codex catalog differs from what the script generates from the Claude Code catalog, which means one of these happened:
+
+- the Claude Code catalog was edited, but the script wasn't run afterwards;
+- the Codex catalog was edited by hand;
+- the script itself changed (for example its policy or category defaults), and the catalog wasn't regenerated.
+
+The workflow log shows the difference between the committed and the expected file. To fix it, run `python3 scripts/sync_marketplaces.py` and commit the result. Don't hand-edit the Codex catalog to match: the next regeneration would overwrite it.
+
+### Things the check doesn't cover
+
+- **The README tables** are not checked: keep them in step by hand (step 3 above).
+- **The plugin repositories themselves** are not checked: each must exist, be public, have `main` as its default branch (the Codex entries ask for `ref` `main`), and contain a plugin manifest (`.claude-plugin/plugin.json`). Codex also reads `.codex-plugin/plugin.json` when a repository has one, and otherwise shows the plugin's version as `local`.
+- **Settings Codex adds per plugin** (`policy`, `category`) are the same for every plugin, set at the top of `scripts/sync_marketplaces.py`. To change one for all plugins, change it there and regenerate.

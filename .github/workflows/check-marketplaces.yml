@@ -1,0 +1,22 @@
+# Check that the Codex catalog (.agents/plugins/marketplace.json) is what
+# scripts/sync_marketplaces.py generates from the Claude Code catalog
+# (.claude-plugin/marketplace.json), so the two list the same plugins.
+
+name: Check marketplaces
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: The Codex catalog matches the Claude Code catalog
+        run: python3 scripts/sync_marketplaces.py --check
